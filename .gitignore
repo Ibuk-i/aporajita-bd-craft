@@ -1,0 +1,10 @@
+# Exclude large raw camera files from Git & GitHub
+RAW PHOTOS/
+RAW VIDEOS/
+
+# Exclude local agent tooling and scratch files
+.agents/
+skills-lock.json
+.DS_Store
+Thumbs.db
+*.log
