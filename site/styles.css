@@ -843,6 +843,35 @@ body.bn-font .hero-title em {
   color: var(--gold-light);
 }
 
+.gallery-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.gallery-more[hidden] {
+  display: none;
+}
+
+.show-all-btn {
+  background: var(--khadi);
+  color: var(--forest);
+  border: 1px solid var(--gold);
+  padding: 11px 26px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.show-all-btn:hover,
+.show-all-btn:focus-visible {
+  background: var(--forest);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
 .catalogue-banner {
   margin-top: 38px;
   background: linear-gradient(135deg, var(--wine) 0%, var(--wine-deep) 60%, var(--forest-deep) 100%);

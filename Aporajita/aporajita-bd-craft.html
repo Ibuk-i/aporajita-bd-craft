@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aporajita BD Craft | অপরাজিতা বিডি ক্রাফট</title>
+  <meta name="description" content="Aporajita (Aparajita) BD Craft: Crafting Heritage, Empowering Women. Handcrafted in Northern Bangladesh. Rangpur Shataranji (GI), handloom, home textiles and jute craft. Contact and e-catalogue." />
+  <meta name="keywords" content="Aporajita BD Craft, Aparajita BD Craft, অপরাজিতা বিডি ক্রাফট, Rangpur Shataranji, handloom, Bangladesh handicraft, jute craft" />
+  <link rel="icon" type="image/png" href="Aporajita_Logo_v7_centered.png" />
+
+  <!-- Open Graph / link preview (WhatsApp, Facebook, etc.)
+       IMPORTANT: replace the og:url and og:image values with your real, full https:// addresses.
+       og:image should be about 1200x630 px (JPG or PNG). -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aporajita BD Craft | অপরাজিতা বিডি ক্রাফট" />
+  <meta property="og:description" content="Crafting Heritage, Empowering Women. Handcrafted in Northern Bangladesh. View our e-catalogue and contact us on WhatsApp." />
+  <meta property="og:url" content="https://YOUR-DOMAIN-HERE/" />
+  <meta property="og:image" content="https://YOUR-DOMAIN-HERE/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-khadi: #FAF6F0;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F3ECE0;
+      --forest: #1C3B2B;
+      --forest-dark: #13291E;
+      --maroon: #5A2324;
+      --maroon-deep: #431819;
+      --gold: #C69C4B;
+      --gold-light: #E6CB8E;
+      --text-main: #1E1C1A;
+      --text-muted: #504A44;
+      --border-subtle: rgba(28, 59, 43, 0.16);
+      --shadow-sm: 0 3px 10px rgba(28, 59, 43, 0.06);
+      --shadow-md: 0 10px 28px rgba(28, 59, 43, 0.10);
+      --radius-lg: 18px;
+      --radius-md: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', 'Hind Siliguri', sans-serif;
+      background-color: var(--bg-khadi);
+      color: var(--text-main);
+      line-height: 1.55;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-image:
+        radial-gradient(rgba(28, 59, 43, 0.045) 1px, transparent 1px),
+        radial-gradient(rgba(90, 35, 36, 0.035) 1px, var(--bg-khadi) 1px);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      padding: 18px 14px 48px;
+    }
+
+    body.modal-open { overflow: hidden; }
+
+    button { font-family: inherit; }
+
+    .bn-font { font-family: 'Hind Siliguri', 'Inter', sans-serif; }
+
+    .container { max-width: 500px; margin: 0 auto; }
+
+    /* Top Bar */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      gap: 8px;
+    }
+
+    .origin-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(28, 59, 43, 0.08);
+      color: var(--forest);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(28, 59, 43, 0.14);
+    }
+
+    .top-actions { display: flex; align-items: center; gap: 8px; }
+
+    .icon-btn, .lang-toggle {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--forest);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease;
+    }
+
+    .icon-btn:active, .lang-toggle:active { transform: scale(0.97); }
+
+    /* Hero */
+    .hero-card {
+      background: linear-gradient(155deg, var(--maroon) 0%, var(--maroon-deep) 55%, var(--forest-dark) 100%);
+      color: #FFFDF9;
+      border-radius: 22px;
+      padding: 26px 20px 22px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(198, 156, 75, 0.35);
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px dashed rgba(223, 192, 125, 0.32);
+      border-radius: 16px;
+      pointer-events: none;
+    }
+
+    .emblem-wrap {
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 12px;
+      background: #FFFFFF;
+      border-radius: 50%;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      border: 3px solid var(--gold);
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .emblem-wrap img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+    .seal-motto {
+      font-family: 'Hind Siliguri', 'Inter', sans-serif;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-title {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      line-height: 1.2;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-subtitle-bn {
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #F6E9CE;
+      margin-top: 2px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .tagline {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 17px;
+      font-style: italic;
+      color: #FFFFFF;
+      margin-top: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .craft-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .craft-tag {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(223, 192, 125, 0.32);
+      color: #FFFFFF;
+    }
+
+    .pillar-line {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(223, 192, 125, 0.22);
+      font-size: 11.5px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      font-weight: 600;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Impact */
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .impact-box {
+      background: var(--forest);
+      color: #FFFDF9;
+      border-radius: var(--radius-md);
+      padding: 12px 8px;
+      text-align: center;
+      border: 1px solid rgba(198, 156, 75, 0.3);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .impact-box.maroon-accent { background: var(--maroon); }
+
+    .impact-num {
+      font-family: 'Playfair Display', 'Hind Siliguri', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold-light);
+      line-height: 1.15;
+    }
+
+    .impact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #F6F1E6;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    /* Section label */
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--forest);
+      margin: 22px 4px 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(28, 59, 43, 0.16);
+    }
+
+    /* Link cards */
+    .link-stack { display: flex; flex-direction: column; gap: 11px; }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      text-decoration: none;
+      color: var(--text-main);
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      text-align: left;
+      width: 100%;
+      font-size: inherit;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold);
+    }
+
+    .link-card:focus-visible, .mini-btn:focus-visible, .icon-btn:focus-visible,
+    .lang-toggle:focus-visible, .modal-close:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .link-card.featured-wa {
+      background: linear-gradient(135deg, #1E4D36 0%, #153827 100%);
+      color: #FFFFFF;
+      border: 1px solid var(--gold);
+    }
+
+    .link-card.featured-cat {
+      background: linear-gradient(135deg, #622627 0%, #481A1B 100%);
+      color: #FFFFFF;
+      border: 1px solid var(--gold);
+    }
+
+    .link-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: var(--bg-soft);
+      color: var(--forest);
+    }
+
+    .featured-wa .link-icon, .featured-cat .link-icon {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--gold-light);
+    }
+
+    .link-body { flex: 1; min-width: 0; }
+
+    .link-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .badge-pill {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #1E1C1A;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .link-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    .featured-wa .link-desc, .featured-cat .link-desc { color: rgba(255, 253, 249, 0.92); }
+
+    .link-arrow { color: var(--gold); font-size: 18px; font-weight: 700; flex-shrink: 0; }
+
+    /* Contact */
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .founder-header {
+      border-bottom: 1px dashed rgba(28, 59, 43, 0.18);
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+    }
+
+    .founder-name { font-size: 16.5px; font-weight: 700; color: var(--forest); }
+    .founder-role { font-size: 12.5px; color: var(--maroon); font-weight: 600; }
+
+    .office-stack { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+
+    .office-pill {
+      background: var(--bg-soft);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 13px;
+      line-height: 1.4;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .office-pill strong {
+      display: block;
+      color: var(--forest);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .map-embed-wrap {
+      margin-top: 2px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-soft);
+      line-height: 0;
+    }
+
+    .map-embed-wrap iframe { width: 100%; height: 210px; border: 0; display: block; }
+
+    .contact-rows { display: flex; flex-direction: column; gap: 8px; }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-soft);
+      padding: 10px 12px;
+      border-radius: 11px;
+      font-size: 13.5px;
+      gap: 8px;
+    }
+
+    .contact-row-info { min-width: 0; }
+
+    .contact-row-info strong {
+      display: block;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--text-muted);
+    }
+
+    .contact-row-info span { font-weight: 600; color: var(--text-main); word-break: break-all; }
+
+    .mini-btns { display: flex; gap: 6px; flex-shrink: 0; }
+
+    .mini-btn {
+      background: var(--forest);
+      color: #FFF;
+      border: none;
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .mini-btn.secondary {
+      background: #FFFFFF;
+      color: var(--forest);
+      border: 1px solid var(--border-subtle);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(28, 59, 43, 0.14);
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    footer strong { color: var(--forest); }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(19, 41, 30, 0.68);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 100;
+      padding: 12px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    @media (min-width: 540px) {
+      .modal-backdrop { align-items: center; }
+    }
+
+    .modal-sheet {
+      background: var(--bg-khadi);
+      width: 100%;
+      max-width: 500px;
+      max-height: 88vh;
+      max-height: 88dvh;
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--gold);
+      animation: slideUp 0.2s ease-out;
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(18px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .modal-header {
+      background: var(--forest);
+      color: #FFFDF9;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .modal-header.maroon { background: var(--maroon); }
+
+    .modal-title { font-size: 16.5px; font-weight: 700; }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: #FFF;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .modal-body {
+      padding: 18px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      font-size: 14px;
+      color: var(--text-main);
+    }
+
+    .modal-body p { margin-bottom: 12px; }
+
+    .info-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 13px 14px;
+      margin-bottom: 10px;
+    }
+
+    .info-box h4 { font-size: 14px; color: var(--forest); margin-bottom: 4px; }
+
+    .bullet-list { list-style: none; margin: 8px 0 0; }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 7px;
+      font-size: 13.5px;
+    }
+
+    .bullet-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--maroon);
+      font-weight: 700;
+    }
+
+    .reg-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 12.5px; }
+
+    .reg-table td {
+      padding: 8px 6px;
+      border-bottom: 1px solid rgba(28, 59, 43, 0.1);
+      vertical-align: top;
+      font-family: 'Hind Siliguri', 'Inter', sans-serif;
+    }
+
+    .reg-table td:first-child { font-weight: 600; color: var(--forest); }
+
+    .reg-table td:last-child {
+      text-align: right;
+      color: var(--maroon);
+      font-weight: 600;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      max-width: 45%;
+    }
+
+    .milestone-item {
+      display: flex;
+      gap: 11px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-subtle);
+      border-radius: 13px;
+      padding: 11px 12px;
+      margin-bottom: 9px;
+    }
+
+    .milestone-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--maroon);
+      color: #FFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .milestone-text strong { display: block; font-size: 13.5px; color: var(--forest); margin-bottom: 2px; }
+    .milestone-text span { font-size: 12.5px; color: var(--text-muted); line-height: 1.45; display: block; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--forest-dark);
+      color: #FFF;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--gold);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 200;
+      max-width: 90vw;
+      text-align: center;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top bar -->
+    <div class="top-bar">
+      <div class="origin-pill">
+        <span>🇧🇩</span>
+        <span data-i18n="originBadge">Handcrafted in Northern Bangladesh</span>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" onclick="sharePage()" type="button">
+          <span data-i18n="shareBtn">Share</span>
+        </button>
+        <button class="lang-toggle" id="langBtn" onclick="toggleLanguage()" type="button">বাংলা</button>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <header class="hero-card">
+      <div class="emblem-wrap">
+        <img src="Aporajita_Logo_v7_centered.png" alt="Aporajita BD Craft logo" />
+      </div>
+
+      <p class="seal-motto" data-i18n="motto">A handicraft project building the capacity of disadvantaged, marginalised women</p>
+      <h1 class="brand-title">APORAJITA BD CRAFT</h1>
+      <div class="brand-subtitle-bn">অপরাজিতা বিডি ক্রাফট</div>
+      <p class="tagline" data-i18n="tagline">Crafting Heritage, Empowering Women</p>
+
+      <div class="craft-tags">
+        <span class="craft-tag" data-i18n="tag1">Handloom</span>
+        <span class="craft-tag" data-i18n="tag2">Shataranji (GI)</span>
+        <span class="craft-tag" data-i18n="tag3">Home Textiles</span>
+        <span class="craft-tag" data-i18n="tag4">Jute & Eco Craft</span>
+      </div>
+
+      <div class="pillar-line" data-i18n="pillars">Authentic Craft • Sustainable Livelihoods • Global Reach</div>
+    </header>
+
+    <!-- Impact -->
+    <section class="impact-grid" aria-label="Impact">
+      <div class="impact-box maroon-accent">
+        <div class="impact-num" data-i18n="statFoundedNum">2018</div>
+        <div class="impact-label" data-i18n="statFounded">Aporajita Founded</div>
+      </div>
+      <div class="impact-box">
+        <div class="impact-num" data-i18n="statWomenNum">2,000+</div>
+        <div class="impact-label" data-i18n="statWomen">Women Trained</div>
+      </div>
+      <div class="impact-box maroon-accent">
+        <div class="impact-num" data-i18n="statGINum">GI Tag</div>
+        <div class="impact-label" data-i18n="statGI">Rangpur Shataranji</div>
+      </div>
+    </section>
+
+    <!-- Primary actions -->
+    <div class="section-label" data-i18n="secActions">Shop, Catalogue & Direct Connect</div>
+    <section class="link-stack">
+      <!-- Catalogue (Google Drive) -->
+      <a class="link-card featured-cat" href="https://drive.google.com/file/d/1aVIdpkXHQfq5tOo2RYQ9dilcog8GmdA1/view?usp=sharing" target="_blank" rel="noopener">
+        <div class="link-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+        </div>
+        <div class="link-body">
+          <div class="link-title">
+            <span data-i18n="catTitle">Our Products & e-Catalogue</span>
+            <span class="badge-pill">PDF</span>
+          </div>
+          <div class="link-desc" data-i18n="catDesc">Browse complete product specifications, designs & lookbook</div>
+        </div>
+        <div class="link-arrow" aria-hidden="true">↗</div>
+      </a>
+
+      <!-- WhatsApp (href is set by script so the message follows the selected language) -->
+      <a class="link-card featured-wa" id="waMain" href="https://wa.me/8801714621089" target="_blank" rel="noopener">
+        <div class="link-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/>
+          </svg>
+        </div>
+        <div class="link-body">
+          <div class="link-title">
+            <span data-i18n="waTitle">Order & Inquire on WhatsApp</span>
+            <span class="badge-pill" data-i18n="fastBadge">Direct</span>
+          </div>
+          <div class="link-desc" data-i18n="waDesc">+880 1714-621089 • Retail, Wholesale & Custom Orders</div>
+        </div>
+        <div class="link-arrow" aria-hidden="true">→</div>
+      </a>
+
+      <!-- Facebook.
+           TIP: replace this share link with your direct page address (https://www.facebook.com/yourpagename). -->
+      <a class="link-card" href="https://www.facebook.com/share/1DhHWYLUPG/" target="_blank" rel="noopener">
+        <div class="link-icon" style="color: #1877F2;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+          </svg>
+        </div>
+        <div class="link-body">
+          <div class="link-title" data-i18n="fbTitle">Official Facebook Page</div>
+          <div class="link-desc" data-i18n="fbDesc">Latest arrivals, DITF & trade fair updates & community showcase</div>
+        </div>
+        <div class="link-arrow" aria-hidden="true">↗</div>
+      </a>
+
+      <!-- How to order -->
+      <button class="link-card" onclick="openModal('orderModal', this)" type="button" aria-haspopup="dialog">
+        <div class="link-icon" style="color: var(--maroon);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M9 11l3 3L22 4"/>
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+          </svg>
+        </div>
+        <div class="link-body">
+          <div class="link-title" data-i18n="orderCardTitle">How to Order</div>
+          <div class="link-desc" data-i18n="orderCardDesc">Simple steps for retail, wholesale & custom orders</div>
+        </div>
+        <div class="link-arrow" aria-hidden="true">›</div>
+      </button>
+    </section>
+
+    <!-- Profile -->
+    <div class="section-label" data-i18n="secProfile">Heritage, Awards & Institutional Profile</div>
+    <section class="link-stack">
+      <button class="link-card" onclick="openModal('heritageModal', this)" type="button" aria-haspopup="dialog">
+        <div class="link-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <div class="link-body">
+          <div class="link-title" data-i18n="heritageCardTitle">Rangpur Shataranji & Grassroots Impact</div>
+          <div class="link-desc" data-i18n="heritageCardDesc">Registered GI heritage, 6-district artisan reach & upcycled eco craft</div>
+        </div>
+        <div class="link-arrow" aria-hidden="true">›</div>
+      </button>
+
+      <button class="link-card" onclick="openModal('awardsModal', this)" type="button" aria-haspopup="dialog">
+        <div class="link-icon" style="color: var(--maroon);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="8" r="7"/>
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+          </svg>
+        </div>
+        <div class="link-body">
+          <div class="link-title" data-i18n="awardsCardTitle">Awards, Registrations & Compliance</div>
+          <div class="link-desc" data-i18n="awardsCardDesc">Iconic Women Award 2026, Best Joyeeta, BSCIC, DWA & NBR</div>
+        </div>
+        <div class="link-arrow" aria-hidden="true">›</div>
+      </button>
+
+      <button class="link-card" onclick="openModal('partnersModal', this)" type="button" aria-haspopup="dialog">
+        <div class="link-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </div>
+        <div class="link-body">
+          <div class="link-title" data-i18n="partnersCardTitle">Institutional & Sourcing Partnerships</div>
+          <div class="link-desc" data-i18n="partnersCardDesc">Joyeeta Foundation, SME Foundation, SDF & global buyers</div>
+        </div>
+        <div class="link-arrow" aria-hidden="true">›</div>
+      </button>
+    </section>
+
+    <!-- Contact -->
+    <div class="section-label" data-i18n="secContact">Direct Contact & Location</div>
+    <section class="contact-card">
+      <div class="founder-header">
+        <div class="founder-name" data-i18n="founderName">Ratna Das (Ratna Sinha)</div>
+        <div class="founder-role" data-i18n="founderRole">Founder & Proprietor • Aporajita BD Craft</div>
+
+        <div class="office-stack">
+          <div class="office-pill">
+            <div>
+              <strong data-i18n="dhakaLabel">Office & Showroom</strong>
+              <span data-i18n="dhakaAddr">Airport Road Super Market, Monipuripara, Farmgate, Tejgaon, Dhaka 1215</span>
+            </div>
+            <a class="mini-btn" href="https://maps.app.goo.gl/SB2bUFXdsxL1p2uZ8" target="_blank" rel="noopener" data-i18n="btnMap">Map</a>
+          </div>
+
+          <div class="map-embed-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.5636191494627!2d90.3887046!3d23.762936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7de596727a3%3A0xc38b1977b820eca1!2sAporajita%20Bd%20Craft!5e0!3m2!1sen!2sbd!4v1795693419986!5m2!1sen!2sbd"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Aporajita BD Craft location map">
+            </iframe>
+          </div>
+
+          <div class="office-pill">
+            <div>
+              <strong data-i18n="hqLabel">Production Hub</strong>
+              <span data-i18n="hqAddr">Shantinagar, Sadar, Thakurgaon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-rows">
+        <div class="contact-row">
+          <div class="contact-row-info">
+            <strong data-i18n="salesLine">Sales & Order WhatsApp</strong>
+            <span>+880 1714-621089</span>
+          </div>
+          <div class="mini-btns">
+            <button class="mini-btn secondary" type="button" onclick="copyText('+8801714621089', 'toastSales')" data-i18n="btnCopy">Copy</button>
+            <a class="mini-btn" id="waChat" href="https://wa.me/8801714621089" target="_blank" rel="noopener" data-i18n="btnChat">Chat</a>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-row-info">
+            <strong data-i18n="founderLine">Founder & Institutional Line</strong>
+            <span>+880 1760-794629</span>
+          </div>
+          <div class="mini-btns">
+            <button class="mini-btn secondary" type="button" onclick="copyText('+8801760794629', 'toastFounder')" data-i18n="btnCopy">Copy</button>
+            <a class="mini-btn" href="tel:+8801760794629" data-i18n="btnCall">Call</a>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-row-info">
+            <strong data-i18n="emailLabel">Official Email</strong>
+            <span>aparajitabdcraft@gmail.com</span>
+          </div>
+          <div class="mini-btns">
+            <button class="mini-btn secondary" type="button" onclick="copyText('aparajitabdcraft@gmail.com', 'toastEmail')" data-i18n="btnCopy">Copy</button>
+            <a class="mini-btn" href="mailto:aparajitabdcraft@gmail.com" data-i18n="btnMail">Mail</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>APORAJITA BD CRAFT</strong> • অপরাজিতা বিডি ক্রাফট</p>
+      <p style="margin-top: 4px;" data-i18n="footerLine">Retail • Wholesale • Corporate Gifts • Custom Branding • Private Label</p>
+    </footer>
+  </div>
+
+  <!-- MODAL: HOW TO ORDER
+       TIP: when you are ready, add your minimum order quantity, delivery areas and payment methods
+       (bKash, Nagad, bank transfer) as a 4th step here. -->
+  <div class="modal-backdrop" id="orderModal" onclick="closeOnBackdrop(event, 'orderModal')">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+      <div class="modal-header maroon">
+        <div class="modal-title" id="orderModalTitle" data-i18n="orderCardTitle">How to Order</div>
+        <button class="modal-close" type="button" onclick="closeModal('orderModal')" data-i18n-aria="closeLabel" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="milestone-item">
+          <div class="milestone-num">1</div>
+          <div class="milestone-text">
+            <strong data-i18n="ord1t">Choose from the catalogue</strong>
+            <span data-i18n="ord1d">Browse the e-catalogue and note the products, designs or colours you like.</span>
+          </div>
+        </div>
+        <div class="milestone-item">
+          <div class="milestone-num">2</div>
+          <div class="milestone-text">
+            <strong data-i18n="ord2t">Message us on WhatsApp</strong>
+            <span data-i18n="ord2d">Send the product names, quantity and delivery location to +880 1714-621089.</span>
+          </div>
+        </div>
+        <div class="milestone-item">
+          <div class="milestone-num">3</div>
+          <div class="milestone-text">
+            <strong data-i18n="ord3t">Confirm price & timeline</strong>
+            <span data-i18n="ord3d">We reply with the price, availability and delivery time. Custom branding and private-label requests are welcome.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: HERITAGE -->
+  <div class="modal-backdrop" id="heritageModal" onclick="closeOnBackdrop(event, 'heritageModal')">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="heritageModalTitle">
+      <div class="modal-header">
+        <div class="modal-title" id="heritageModalTitle" data-i18n="heritageCardTitle">Rangpur Shataranji & Grassroots Impact</div>
+        <button class="modal-close" type="button" onclick="closeModal('heritageModal')" data-i18n-aria="closeLabel" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <p data-i18n-html="her1">
+          <strong>Rangpur Shataranji</strong> is a centuries-old hand-woven carpet tradition of northern Bangladesh. Historical accounts connect the craft with Mughal-era royal courts. Its weaving centre grew around Pirpur, later known as Nisbetganj, near Rangpur, where British-era patronage helped improve production and expand trade.
+        </p>
+        <p data-i18n-html="her2">
+          It is woven on handlooms from cotton, jute, wool and upcycled garment-waste yarn, and its techniques pass from one generation to the next. <strong>Rangpur Shataranji is a registered Geographical Indication (GI) product of Bangladesh.</strong>
+        </p>
+
+        <div class="info-box">
+          <h4 data-i18n="herBoxTitle">Heritage into Livelihoods (2,000+ Women Trained)</h4>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li data-i18n-html="herLi1"><strong>Inclusive Artisan Network:</strong> Empowering marginalised rural women and indigenous communities (Santal, Garo, Rajbanshi, Oraon, Harijan, Bashmali & persons with disabilities) across Thakurgaon, Nilphamari, Dinajpur, Panchagarh, Tangail, and Dhaka.</li>
+            <li data-i18n-html="herLi2"><strong>Home-Based Production:</strong> Handlooms and raw materials supplied directly to artisans' homes so they earn sustainable income alongside family life.</li>
+            <li data-i18n-html="herLi3"><strong>Eco-Friendly Craft:</strong> Combining natural fibres (jute, hogla leaf, bamboo, cane, water hyacinth) with recycled garment yarn.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: AWARDS -->
+  <div class="modal-backdrop" id="awardsModal" onclick="closeOnBackdrop(event, 'awardsModal')">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="awardsModalTitle">
+      <div class="modal-header maroon">
+        <div class="modal-title" id="awardsModalTitle" data-i18n="awardsCardTitle">Awards, Registrations & Compliance</div>
+        <button class="modal-close" type="button" onclick="closeModal('awardsModal')" data-i18n-aria="closeLabel" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="milestone-item">
+          <div class="milestone-num">1</div>
+          <div class="milestone-text">
+            <strong data-i18n="aw1t">Iconic Women Award 2026 – Social Impact</strong>
+            <span data-i18n="aw1d">Ratna Das was honoured at the 3rd International Women Parliament in Dhaka on 30 October 2026.</span>
+          </div>
+        </div>
+        <div class="milestone-item">
+          <div class="milestone-num">2</div>
+          <div class="milestone-text">
+            <strong data-i18n="aw2t">District-level Best Joyeeta Recognition</strong>
+            <span data-i18n="aw2d">Economically Successful Woman – Department of Women Affairs and District Administration, Thakurgaon, 9 December 2023.</span>
+          </div>
+        </div>
+        <div class="milestone-item">
+          <div class="milestone-num">3</div>
+          <div class="milestone-text">
+            <strong data-i18n="aw3t">Inclusive Growth: Gender Lens Investing</strong>
+            <span data-i18n="aw3d">Training certificate issued by Truvalu Enterprises Limited on 8 July 2025.</span>
+          </div>
+        </div>
+        <div class="milestone-item">
+          <div class="milestone-num">4</div>
+          <div class="milestone-text">
+            <strong data-i18n="aw4t">Tax Compliance (NBR)</strong>
+            <span data-i18n="aw4d">NBR tax certificate issued 5 February 2024; 2025-2026 tax return submitted.</span>
+          </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 12px;">
+          <h4 data-i18n="regTitle">Official Government Registrations</h4>
+          <table class="reg-table">
+            <tr>
+              <td data-i18n="reg1l">BSCIC Cottage Industry (Aporajita BD Craft Creation)</td>
+              <td data-i18n="reg1v">30 Jan 2025</td>
+            </tr>
+            <tr>
+              <td data-i18n="reg2l">BSCIC Registration</td>
+              <td>TH20230926-0012744</td>
+            </tr>
+            <tr>
+              <td data-i18n="reg3l">Dept. of Women Affairs</td>
+              <td>মবিঅ/ঠাক/২০২৩/১৩৩</td>
+            </tr>
+            <tr>
+              <td data-i18n="reg4l">Joyeeta Foundation</td>
+              <td>২০১০০৩০৫</td>
+            </tr>
+            <tr>
+              <td data-i18n="reg5l">Dept. of Youth Development</td>
+              <td>৬৮/নি:/ঠাক/২৪</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: PARTNERSHIPS -->
+  <div class="modal-backdrop" id="partnersModal" onclick="closeOnBackdrop(event, 'partnersModal')">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="partnersModalTitle">
+      <div class="modal-header">
+        <div class="modal-title" id="partnersModalTitle" data-i18n="partnersCardTitle">Institutional & Sourcing Partnerships</div>
+        <button class="modal-close" type="button" onclick="closeModal('partnersModal')" data-i18n-aria="closeLabel" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <p data-i18n="par1">
+          We welcome responsible partnerships that expand sustainable livelihoods, strengthen market access and bring authentic Bangladeshi craft to wider audiences.
+        </p>
+        <div class="info-box">
+          <h4 data-i18n="parBox1">Who We Partner With</h4>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li data-i18n="parLi1">International buyers and sourcing teams</li>
+            <li data-i18n="parLi2">Retailers, distributors and private-label partners</li>
+            <li data-i18n="parLi3">Development organisations and social-impact partners</li>
+            <li data-i18n="parLi4">Corporate gifting and custom-order clients</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h4 data-i18n="parBox2">Market Presence & Institutional Track Record</h4>
+          <ul class="bullet-list" style="margin-bottom: 0;">
+            <li data-i18n-html="parLi5">Regular exhibitor at <strong>Dhaka International Trade Fair (DITF), Purbachal</strong>, EPB Handicraft Fairs, and national SME expos.</li>
+            <li data-i18n-html="parLi6">Executed skill-development and capacity-building projects with <strong>Joyeeta Foundation</strong>, <strong>SME Foundation</strong>, <strong>Social Development Foundation (SDF)</strong>, and <strong>BARI</strong>.</li>
+            <li data-i18n="parLi7">Ongoing engagement with government and industry bodies for compliance, quality assurance, and export readiness.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+
+  <script>
+    const TRANSLATIONS = {
+      en: {
+        originBadge: "Handcrafted in Northern Bangladesh",
+        shareBtn: "Share",
+        motto: "A handicraft project building the capacity of disadvantaged, marginalised women",
+        tagline: "Crafting Heritage, Empowering Women",
+        tag1: "Handloom", tag2: "Shataranji (GI)", tag3: "Home Textiles", tag4: "Jute & Eco Craft",
+        pillars: "Authentic Craft • Sustainable Livelihoods • Global Reach",
+        statFoundedNum: "2018", statFounded: "Aporajita Founded",
+        statWomenNum: "2,000+", statWomen: "Women Trained",
+        statGINum: "GI Tag", statGI: "Rangpur Shataranji",
+        secActions: "Shop, Catalogue & Direct Connect",
+        catTitle: "Our Products & e-Catalogue",
+        catDesc: "Browse complete product specifications, designs & lookbook",
+        waTitle: "Order & Inquire on WhatsApp",
+        fastBadge: "Direct",
+        waDesc: "+880 1714-621089 • Retail, Wholesale & Custom Orders",
+        fbTitle: "Official Facebook Page",
+        fbDesc: "Latest arrivals, DITF & trade fair updates & community showcase",
+        orderCardTitle: "How to Order",
+        orderCardDesc: "Simple steps for retail, wholesale & custom orders",
+        secProfile: "Heritage, Awards & Institutional Profile",
+        heritageCardTitle: "Rangpur Shataranji & Grassroots Impact",
+        heritageCardDesc: "Registered GI heritage, 6-district artisan reach & upcycled eco craft",
+        awardsCardTitle: "Awards, Registrations & Compliance",
+        awardsCardDesc: "Iconic Women Award 2026, Best Joyeeta, BSCIC, DWA & NBR",
+        partnersCardTitle: "Institutional & Sourcing Partnerships",
+        partnersCardDesc: "Joyeeta Foundation, SME Foundation, SDF & global buyers",
+        secContact: "Direct Contact & Location",
+        founderName: "Ratna Das (Ratna Sinha)",
+        founderRole: "Founder & Proprietor • Aporajita BD Craft",
+        dhakaLabel: "Office & Showroom",
+        dhakaAddr: "Airport Road Super Market, Monipuripara, Farmgate, Tejgaon, Dhaka 1215",
+        hqLabel: "Production Hub",
+        hqAddr: "Shantinagar, Sadar, Thakurgaon",
+        salesLine: "Sales & Order WhatsApp",
+        founderLine: "Founder & Institutional Line",
+        emailLabel: "Official Email",
+        btnMap: "Map", btnCopy: "Copy", btnChat: "Chat", btnCall: "Call", btnMail: "Mail",
+        footerLine: "Retail • Wholesale • Corporate Gifts • Custom Branding • Private Label",
+        closeLabel: "Close",
+        toastSales: "Sales number copied!",
+        toastFounder: "Founder number copied!",
+        toastEmail: "Email copied!",
+        toastLink: "Link copied!",
+        shareText: "Crafting Heritage, Empowering Women. Handcrafted in Northern Bangladesh.",
+        waMessage: "Hello Aporajita BD Craft! I would like to inquire about your products and catalogue.",
+        ord1t: "Choose from the catalogue",
+        ord1d: "Browse the e-catalogue and note the products, designs or colours you like.",
+        ord2t: "Message us on WhatsApp",
+        ord2d: "Send the product names, quantity and delivery location to +880 1714-621089.",
+        ord3t: "Confirm price & timeline",
+        ord3d: "We reply with the price, availability and delivery time. Custom branding and private-label requests are welcome.",
+        her1: "<strong>Rangpur Shataranji</strong> is a centuries-old hand-woven carpet tradition of northern Bangladesh. Historical accounts connect the craft with Mughal-era royal courts. Its weaving centre grew around Pirpur, later known as Nisbetganj, near Rangpur, where British-era patronage helped improve production and expand trade.",
+        her2: "It is woven on handlooms from cotton, jute, wool and upcycled garment-waste yarn, and its techniques pass from one generation to the next. <strong>Rangpur Shataranji is a registered Geographical Indication (GI) product of Bangladesh.</strong>",
+        herBoxTitle: "Heritage into Livelihoods (2,000+ Women Trained)",
+        herLi1: "<strong>Inclusive Artisan Network:</strong> Empowering marginalised rural women and indigenous communities (Santal, Garo, Rajbanshi, Oraon, Harijan, Bashmali & persons with disabilities) across Thakurgaon, Nilphamari, Dinajpur, Panchagarh, Tangail, and Dhaka.",
+        herLi2: "<strong>Home-Based Production:</strong> Handlooms and raw materials supplied directly to artisans' homes so they earn sustainable income alongside family life.",
+        herLi3: "<strong>Eco-Friendly Craft:</strong> Combining natural fibres (jute, hogla leaf, bamboo, cane, water hyacinth) with recycled garment yarn.",
+        aw1t: "Iconic Women Award 2026 – Social Impact",
+        aw1d: "Ratna Das was honoured at the 3rd International Women Parliament in Dhaka on 30 October 2026.",
+        aw2t: "District-level Best Joyeeta Recognition",
+        aw2d: "Economically Successful Woman – Department of Women Affairs and District Administration, Thakurgaon, 9 December 2023.",
+        aw3t: "Inclusive Growth: Gender Lens Investing",
+        aw3d: "Training certificate issued by Truvalu Enterprises Limited on 8 July 2025.",
+        aw4t: "Tax Compliance (NBR)",
+        aw4d: "NBR tax certificate issued 5 February 2024; 2025-2026 tax return submitted.",
+        regTitle: "Official Government Registrations",
+        reg1l: "BSCIC Cottage Industry (Aporajita BD Craft Creation)", reg1v: "30 Jan 2025",
+        reg2l: "BSCIC Registration",
+        reg3l: "Dept. of Women Affairs",
+        reg4l: "Joyeeta Foundation",
+        reg5l: "Dept. of Youth Development",
+        par1: "We welcome responsible partnerships that expand sustainable livelihoods, strengthen market access and bring authentic Bangladeshi craft to wider audiences.",
+        parBox1: "Who We Partner With",
+        parLi1: "International buyers and sourcing teams",
+        parLi2: "Retailers, distributors and private-label partners",
+        parLi3: "Development organisations and social-impact partners",
+        parLi4: "Corporate gifting and custom-order clients",
+        parBox2: "Market Presence & Institutional Track Record",
+        parLi5: "Regular exhibitor at <strong>Dhaka International Trade Fair (DITF), Purbachal</strong>, EPB Handicraft Fairs, and national SME expos.",
+        parLi6: "Executed skill-development and capacity-building projects with <strong>Joyeeta Foundation</strong>, <strong>SME Foundation</strong>, <strong>Social Development Foundation (SDF)</strong>, and <strong>BARI</strong>.",
+        parLi7: "Ongoing engagement with government and industry bodies for compliance, quality assurance, and export readiness."
+      },
+      bn: {
+        originBadge: "উত্তরবঙ্গের ঐতিহ্যবাহী হস্তশিল্প",
+        shareBtn: "শেয়ার",
+        motto: "সুবিধাবঞ্চিত প্রান্তিক নারীদের সক্ষমতা বিনির্মাণে একটি হস্তশিল্প প্রকল্প",
+        tagline: "ঐতিহ্যের বুনন, নারীর ক্ষমতায়ন",
+        tag1: "তাঁতশিল্প", tag2: "শতরঞ্জি (GI)", tag3: "হোম টেক্সটাইল", tag4: "পাট ও পরিবেশবান্ধব শিল্প",
+        pillars: "খাঁটি কারুশিল্প • টেকসই জীবিকা • বিশ্বব্যাপী বিস্তার",
+        statFoundedNum: "২০১৮", statFounded: "প্রতিষ্ঠাকাল",
+        statWomenNum: "২,০০০+", statWomen: "প্রশিক্ষিত নারী",
+        statGINum: "জিআই ট্যাগ", statGI: "রংপুর শতরঞ্জি",
+        secActions: "পণ্যসমূহ, ক্যাটালগ ও সরাসরি যোগাযোগ",
+        catTitle: "আমাদের পণ্য ও ই-ক্যাটালগ",
+        catDesc: "আমাদের সকল পণ্যের বিবরণ, ডিজাইন ও ক্যাটালগ দেখুন",
+        waTitle: "হোয়াটসঅ্যাপে অর্ডার ও তথ্য জানুন",
+        fastBadge: "সরাসরি",
+        waDesc: "+880 1714-621089 • খুচরা, পাইকারি ও কাস্টম অর্ডার",
+        fbTitle: "অফিশিয়াল ফেসবুক পেজ",
+        fbDesc: "নতুন কালেকশন, বাণিজ্য মেলা ও কার্যক্রমের নিয়মিত খবর",
+        orderCardTitle: "অর্ডার করবেন যেভাবে",
+        orderCardDesc: "খুচরা, পাইকারি ও কাস্টম অর্ডারের সহজ ধাপ",
+        secProfile: "ঐতিহ্য, সম্মাননা ও প্রাতিষ্ঠানিক প্রোফাইল",
+        heritageCardTitle: "রংপুর শতরঞ্জি ও তৃণমূল নারীদের সাফল্য",
+        heritageCardDesc: "নিবন্ধিত জিআই ঐতিহ্য, ৬ জেলায় প্রশিক্ষণ ও পরিবেশবান্ধব বুনন",
+        awardsCardTitle: "পুরস্কার, নিবন্ধন ও কমপ্লায়েন্স",
+        awardsCardDesc: "আইকনিক উইমেন অ্যাওয়ার্ড ২০২৬, শ্রেষ্ঠ জয়িতা, বিসিক ও এনবিআর",
+        partnersCardTitle: "প্রাতিষ্ঠানিক ও সোর্সিং পার্টনারশিপ",
+        partnersCardDesc: "জয়িতা ফাউন্ডেশন, এসএমই ফাউন্ডেশন, এসডিএফ ও আন্তর্জাতিক ক্রেতা",
+        secContact: "সরাসরি যোগাযোগ ও ঠিকানা",
+        founderName: "রত্না দাস (রত্না সিনহা)",
+        founderRole: "প্রতিষ্ঠাতা ও স্বত্বাধিকারী • অপরাজিতা বিডি ক্রাফট",
+        dhakaLabel: "অফিস ও শোরুম",
+        dhakaAddr: "এয়ারপোর্ট রোড সুপার মার্কেট, মনিপুরীপাড়া, ফার্মগেট, তেজগাঁও, ঢাকা ১২১৫",
+        hqLabel: "উৎপাদন কেন্দ্র",
+        hqAddr: "শান্তিনগর, সদর, ঠাকুরগাঁও",
+        salesLine: "বিক্রয় ও অর্ডার হোয়াটসঅ্যাপ",
+        founderLine: "প্রতিষ্ঠাতা ও প্রাতিষ্ঠানিক নম্বর",
+        emailLabel: "অফিসিয়াল ইমেইল",
+        btnMap: "ম্যাপ", btnCopy: "কপি", btnChat: "চ্যাট", btnCall: "কল", btnMail: "মেইল",
+        footerLine: "খুচরা • পাইকারি • কর্পোরেট গিফট • কাস্টম ব্র্যান্ডিং • প্রাইভেট লেবেল",
+        closeLabel: "বন্ধ করুন",
+        toastSales: "বিক্রয়ের নম্বর কপি হয়েছে!",
+        toastFounder: "প্রতিষ্ঠাতার নম্বর কপি হয়েছে!",
+        toastEmail: "ইমেইল কপি হয়েছে!",
+        toastLink: "লিংক কপি হয়েছে!",
+        shareText: "ঐতিহ্যের বুনন, নারীর ক্ষমতায়ন। উত্তরবঙ্গের ঐতিহ্যবাহী হস্তশিল্প।",
+        waMessage: "হ্যালো অপরাজিতা বিডি ক্রাফট! আমি আপনাদের পণ্য ও ক্যাটালগ সম্পর্কে জানতে চাই।",
+        ord1t: "ক্যাটালগ থেকে বেছে নিন",
+        ord1d: "ই-ক্যাটালগ দেখে পছন্দের পণ্য, ডিজাইন বা রঙ বেছে নিন।",
+        ord2t: "হোয়াটসঅ্যাপে মেসেজ করুন",
+        ord2d: "পণ্যের নাম, পরিমাণ ও ডেলিভারির ঠিকানা +880 1714-621089 নম্বরে পাঠান।",
+        ord3t: "দাম ও সময়সীমা নিশ্চিত করুন",
+        ord3d: "আমরা দাম, প্রাপ্যতা ও ডেলিভারির সময় জানিয়ে দেব। কাস্টম ব্র্যান্ডিং ও প্রাইভেট লেবেলের অনুরোধও গ্রহণ করা হয়।",
+        her1: "<strong>রংপুর শতরঞ্জি</strong> উত্তরবঙ্গের শত শত বছরের পুরোনো হাতে বোনা কার্পেট ঐতিহ্য। ঐতিহাসিক বিবরণে এই শিল্পের সঙ্গে মুঘল আমলের রাজদরবারের সংযোগ পাওয়া যায়। এর বয়নকেন্দ্র গড়ে ওঠে রংপুরের কাছে পীরপুর (পরে নিসবেতগঞ্জ নামে পরিচিত) এলাকাকে ঘিরে, যেখানে ব্রিটিশ আমলের পৃষ্ঠপোষকতা উৎপাদন উন্নত ও বাণিজ্য সম্প্রসারণে সহায়তা করেছিল।",
+        her2: "তাঁতে সুতি, পাট, উল ও পুনর্ব্যবহৃত গার্মেন্টস বর্জ্যের সুতা দিয়ে এটি বোনা হয়, আর কৌশলগুলো প্রজন্ম থেকে প্রজন্মে হস্তান্তরিত হয়। <strong>রংপুর শতরঞ্জি বাংলাদেশের নিবন্ধিত ভৌগোলিক নির্দেশক (জিআই) পণ্য।</strong>",
+        herBoxTitle: "ঐতিহ্য থেকে জীবিকা (২,০০০+ নারী প্রশিক্ষিত)",
+        herLi1: "<strong>অন্তর্ভুক্তিমূলক কারিগর নেটওয়ার্ক:</strong> ঠাকুরগাঁও, নীলফামারী, দিনাজপুর, পঞ্চগড়, টাঙ্গাইল ও ঢাকায় প্রান্তিক গ্রামীণ নারী এবং আদিবাসী সম্প্রদায়ের (সাঁওতাল, গারো, রাজবংশী, ওরাওঁ, হরিজন, বাঁশফোড় ও প্রতিবন্ধী ব্যক্তি) ক্ষমতায়ন।",
+        herLi2: "<strong>বাড়িতে বসে উৎপাদন:</strong> কারিগরদের বাড়িতেই তাঁত ও কাঁচামাল পৌঁছে দেওয়া হয়, যাতে তারা পরিবারের পাশাপাশি টেকসই আয় করতে পারেন।",
+        herLi3: "<strong>পরিবেশবান্ধব শিল্প:</strong> প্রাকৃতিক তন্তু (পাট, হোগলা পাতা, বাঁশ, বেত, কচুরিপানা) ও পুনর্ব্যবহৃত গার্মেন্টস সুতার সমন্বয়।",
+        aw1t: "আইকনিক উইমেন অ্যাওয়ার্ড ২০২৬ – সোশ্যাল ইমপ্যাক্ট",
+        aw1d: "ঢাকায় ৩য় আন্তর্জাতিক নারী পার্লামেন্টে ৩০ অক্টোবর ২০২৬ তারিখে রত্না দাস সম্মাননা লাভ করেন।",
+        aw2t: "জেলা পর্যায়ে শ্রেষ্ঠ জয়িতা সম্মাননা",
+        aw2d: "অর্থনৈতিকভাবে সফল নারী – মহিলা বিষয়ক অধিদপ্তর ও জেলা প্রশাসন, ঠাকুরগাঁও, ৯ ডিসেম্বর ২০২৩।",
+        aw3t: "ইনক্লুসিভ গ্রোথ: জেন্ডার লেন্স ইনভেস্টিং",
+        aw3d: "ট্রুভ্যালু এন্টারপ্রাইজেস লিমিটেড প্রদত্ত প্রশিক্ষণ সনদ, ৮ জুলাই ২০২৫।",
+        aw4t: "ট্যাক্স কমপ্লায়েন্স (এনবিআর)",
+        aw4d: "এনবিআর ট্যাক্স সনদ, ৫ ফেব্রুয়ারি ২০২৪; ২০২৫-২০২৬ করবর্ষের রিটার্ন দাখিল সম্পন্ন।",
+        regTitle: "সরকারি নিবন্ধনসমূহ",
+        reg1l: "বিসিক কুটির শিল্প (অপরাজিতা বিডি ক্রাফট ক্রিয়েশন)", reg1v: "৩০ জানুয়ারি ২০২৫",
+        reg2l: "বিসিক নিবন্ধন",
+        reg3l: "মহিলা বিষয়ক অধিদপ্তর",
+        reg4l: "জয়িতা ফাউন্ডেশন",
+        reg5l: "যুব উন্নয়ন অধিদপ্তর",
+        par1: "টেকসই জীবিকা সম্প্রসারণ, বাজারে প্রবেশাধিকার জোরদার এবং খাঁটি বাংলাদেশি কারুশিল্পকে আরও বিস্তৃত দর্শকের কাছে পৌঁছে দিতে আমরা দায়িত্বশীল অংশীদারিত্বকে স্বাগত জানাই।",
+        parBox1: "যাদের সঙ্গে আমরা কাজ করি",
+        parLi1: "আন্তর্জাতিক ক্রেতা ও সোর্সিং টিম",
+        parLi2: "খুচরা বিক্রেতা, পরিবেশক ও প্রাইভেট লেবেল পার্টনার",
+        parLi3: "উন্নয়ন সংস্থা ও সামাজিক প্রভাব সৃষ্টিকারী অংশীদার",
+        parLi4: "কর্পোরেট গিফট ও কাস্টম অর্ডারের গ্রাহক",
+        parBox2: "বাজারে উপস্থিতি ও প্রাতিষ্ঠানিক অভিজ্ঞতা",
+        parLi5: "<strong>ঢাকা আন্তর্জাতিক বাণিজ্য মেলা (ডিআইটিএফ), পূর্বাচল</strong>, ইপিবি হস্তশিল্প মেলা ও জাতীয় এসএমই মেলায় নিয়মিত অংশগ্রহণকারী।",
+        parLi6: "<strong>জয়িতা ফাউন্ডেশন</strong>, <strong>এসএমই ফাউন্ডেশন</strong>, <strong>সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন (এসডিএফ)</strong> ও <strong>বারি</strong>-র সঙ্গে দক্ষতা উন্নয়ন ও সক্ষমতা বৃদ্ধি প্রকল্প বাস্তবায়ন।",
+        parLi7: "কমপ্লায়েন্স, মান নিশ্চিতকরণ ও রপ্তানি প্রস্তুতির জন্য সরকারি ও শিল্প সংস্থাগুলোর সঙ্গে নিয়মিত যোগাযোগ।"
+      }
+    };
+
+    const WA_NUMBER = "8801714621089";
+    let currentLang = "en";
+    let lastTrigger = null;
+
+    function t(key) {
+      return (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang][key]) || TRANSLATIONS.en[key] || key;
+    }
+
+    function applyLanguage() {
+      const dict = TRANSLATIONS[currentLang];
+      document.documentElement.lang = currentLang;
+      document.body.classList.toggle("bn-font", currentLang === "bn");
+      document.getElementById("langBtn").textContent = currentLang === "en" ? "বাংলা" : "English";
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+      document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-aria");
+        if (dict[key] !== undefined) el.setAttribute("aria-label", dict[key]);
+      });
+
+      // WhatsApp message follows the selected language
+      const waUrl = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(dict.waMessage);
+      const waMain = document.getElementById("waMain");
+      const waChat = document.getElementById("waChat");
+      if (waMain) waMain.href = waUrl;
+      if (waChat) waChat.href = waUrl;
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === "en" ? "bn" : "en";
+      try { localStorage.setItem("aporajita_lang", currentLang); } catch (e) {}
+      applyLanguage();
+    }
+
+    function initLanguage() {
+      let saved = null;
+      try { saved = localStorage.getItem("aporajita_lang"); } catch (e) {}
+      if (saved === "en" || saved === "bn") {
+        currentLang = saved;
+      } else {
+        const browserLang = (navigator.language || "en").toLowerCase();
+        currentLang = browserLang.startsWith("bn") ? "bn" : "en";
+      }
+      applyLanguage();
+    }
+
+    /* Modals */
+    function openModal(id, trigger) {
+      const modal = document.getElementById(id);
+      if (!modal) return;
+      lastTrigger = trigger || document.activeElement;
+      modal.classList.add("open");
+      document.body.classList.add("modal-open");
+      const closeBtn = modal.querySelector(".modal-close");
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      if (!modal) return;
+      modal.classList.remove("open");
+      if (!document.querySelector(".modal-backdrop.open")) {
+        document.body.classList.remove("modal-open");
+      }
+      if (lastTrigger && typeof lastTrigger.focus === "function") lastTrigger.focus();
+    }
+
+    function closeOnBackdrop(event, id) {
+      if (event.target.id === id) closeModal(id);
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        const open = document.querySelector(".modal-backdrop.open");
+        if (open) closeModal(open.id);
+      }
+    });
+
+    /* Copy / share / toast */
+    function copyText(text, toastKey) {
+      const done = () => showToast(t(toastKey));
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(() => showToast(text));
+      } else {
+        showToast(text);
+      }
+    }
+
+    function sharePage() {
+      const url = window.location.href;
+      if (navigator.share) {
+        navigator.share({
+          title: "Aporajita BD Craft | অপরাজিতা বিডি ক্রাফট",
+          text: t("shareText"),
+          url: url
+        }).catch(() => {});
+      } else {
+        copyText(url, "toastLink");
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
+    }
+
+    initLanguage();
+  </script>
+</body>
+</html>
