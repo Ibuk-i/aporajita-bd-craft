@@ -6,81 +6,7 @@
 const WA_NUMBER = "8801714621089";
 const CATALOGUE_URL = "https://drive.google.com/file/d/1aVIdpkXHQfq5tOo2RYQ9dilcog8GmdA1/view?usp=sharing";
 
-const GALLERY_ITEMS = [
-  // Editorial
-  { slug: "editorial-trio-festive", cat: "editorial", landscape: false, titleEn: "Festive Heritage Trio", titleBn: "উৎসবের ঐতিহ্যবাহী শাড়ি কালেকশন", subEn: "Marigold, Ash Grey & Deep Wine", subBn: "বাসন্তী, ছাই ও গাঢ় মেরুন" },
-  { slug: "editorial-trio-garden", cat: "editorial", landscape: false, titleEn: "Garden Editorial Trio", titleBn: "প্রকৃতির সান্নিধ্যে শাড়ি সিরিজ", subEn: "Handcrafted Sarees", subBn: "হাতে তৈরি শাড়ি" },
-  { slug: "editorial-duo-marigold-wine", cat: "editorial", landscape: false, titleEn: "Marigold & Wine Duo", titleBn: "বাসন্তী ও ওয়াইন মেরুন জুটি", subEn: "Handloom Sarees", subBn: "তাঁতের শাড়ি" },
-  { slug: "editorial-trio-studio", cat: "editorial", landscape: false, titleEn: "Studio Heritage Trio", titleBn: "স্টুডিও এডিটোরিয়াল কালেকশন", subEn: "Charcoal, Terracotta & Indigo", subBn: "চারকোল, টেরাকোটা ও নীল" },
-
-  // Sarees
-  { slug: "saree-olive-garden", cat: "sarees", landscape: false, titleEn: "Olive Botanical Print Saree", titleBn: "অলিভ বোটানিক্যাল প্রিন্ট শাড়ি", subEn: "Handcrafted Saree", subBn: "হস্তশিল্প শাড়ি" },
-  { slug: "saree-olive-seated", cat: "sarees", landscape: false, titleEn: "Olive Green Saree Look", titleBn: "অলিভ সবুজ শাড়ি লুক", subEn: "Classic Drape", subBn: "ক্লাসিক ড্রেপ" },
-  { slug: "saree-charcoal-portrait", cat: "sarees", landscape: false, titleEn: "Charcoal Motif Saree", titleBn: "চারকোল নকশা শাড়ি", subEn: "Evening Heritage", subBn: "সন্ধ্যার ঐতিহ্য" },
-  { slug: "saree-charcoal-balcony", cat: "sarees", landscape: false, titleEn: "Charcoal Saree Full Drape", titleBn: "চারকোল শাড়ি ফুল লুক", subEn: "Soft Handloom", subBn: "নরম তাঁত" },
-  { slug: "saree-slate-namaste", cat: "sarees", landscape: false, titleEn: "Slate Geometric Saree", titleBn: "স্লেট জ্যামিতিক শাড়ি", subEn: "Warm Artisan Spirit", subBn: "কারিগরের ভালোবাসা" },
-  { slug: "saree-blush-balcony", cat: "sarees", landscape: false, titleEn: "Blush Rose Print Saree", titleBn: "ব্লাশ গোলাপি প্রিন্ট শাড়ি", subEn: "Everyday Elegance", subBn: "প্রতিদিনের আভিজাত্য" },
-  { slug: "saree-blush-rickshaw", cat: "sarees", landscape: false, titleEn: "Blush Rose — Rickshaw Art", titleBn: "ব্লাশ গোলাপি ও রিকশা আর্ট", subEn: "Bangladesh Heritage", subBn: "বাংলার ঐতিহ্য" },
-  { slug: "saree-indigo-drape", cat: "sarees", landscape: false, titleEn: "Royal Indigo Saree Drape", titleBn: "রয়্যাল ইন্ডিগো শাড়ি", subEn: "Traditional Block Motif", subBn: "ঐতিহ্যবাহী ব্লক নকশা" },
-  { slug: "saree-indigo-portrait", cat: "sarees", landscape: false, titleEn: "Royal Indigo Portrait", titleBn: "রয়্যাল ইন্ডিগো পোর্ট্রেট", subEn: "Handcrafted Cotton", subBn: "হাতে বোনা সুতি" },
-  { slug: "saree-terracotta-balcony", cat: "sarees", landscape: false, titleEn: "Terracotta Earth Saree", titleBn: "টেরাকোটা মাটির রঙের শাড়ি", subEn: "Natural Earth Tone", subBn: "প্রাকৃতিক মাটির রঙ" },
-  { slug: "saree-terracotta-rickshaw", cat: "sarees", landscape: false, titleEn: "Terracotta — Rickshaw Art", titleBn: "টেরাকোটা ও রিকশা আর্ট", subEn: "Heritage Story", subBn: "ঐতিহ্যের গল্প" },
-  { slug: "saree-charcoal-steps", cat: "sarees", landscape: false, titleEn: "Charcoal Editorial Drape", titleBn: "চারকোল এডিটোরিয়াল লুক", subEn: "Modern Silhouette", subBn: "আধুনিক উপস্থাপনা" },
-  { slug: "saree-ash-garden", cat: "sarees", landscape: false, titleEn: "Ash Grey Classic Saree", titleBn: "ছাই রঙের ক্লাসিক শাড়ি", subEn: "Subtle Artisan Print", subBn: "সৌম্য কারুপ্রিন্ট" },
-  { slug: "saree-marigold-portrait", cat: "sarees", landscape: false, titleEn: "Marigold Festive Saree", titleBn: "বাসন্তী হলুদ উৎসবের শাড়ি", subEn: "Radiant Handloom", subBn: "উজ্জ্বল তাঁত" },
-  { slug: "saree-wine-garden", cat: "sarees", landscape: false, titleEn: "Deep Wine Maroon Saree", titleBn: "গাঢ় ওয়াইন মেরুন শাড়ি", subEn: "Signature Brand Tone", subBn: "ব্র্যান্ডের সিগনেচার রঙ" },
-  { slug: "saree-wine-drape", cat: "sarees", landscape: false, titleEn: "Wine Saree Flowing Drape", titleBn: "ওয়াইন মেরুন শাড়ির ড্রেপ", subEn: "Handwoven Grace", subBn: "হাতে বোনা সৌন্দর্য" },
-
-  // Three-Piece & Textiles
-  { slug: "set-indigo-flatlay", cat: "textiles", landscape: true, titleEn: "Royal Indigo Three-Piece Set", titleBn: "রয়্যাল ইন্ডিগো থ্রি-পিস সেট", subEn: "Styled on Handwoven Shataranji", subBn: "হাতে বোনা শতরঞ্জির ওপর" },
-  { slug: "set-indigo-dupatta", cat: "textiles", landscape: true, titleEn: "Indigo Dupatta & Dress Set", titleBn: "ইন্ডিগো ওড়না ও থ্রি-পিস", subEn: "Unstitched Cotton", subBn: "আনস্টিচড সুতি" },
-  { slug: "set-purple-shataranji", cat: "textiles", landscape: true, titleEn: "Deep Purple Three-Piece Set", titleBn: "বেগুনি থ্রি-পিস সেট", subEn: "Hand-Printed Detail", subBn: "হ্যান্ড-প্রিন্ট নকশা" },
-  { slug: "set-charcoal-dupatta", cat: "textiles", landscape: true, titleEn: "Charcoal Handloom Dupatta", titleBn: "চারকোল তাঁতের ওড়না", subEn: "Breathable Weave", subBn: "আরামদায়ক বুনন" },
-  { slug: "set-blush-dupatta", cat: "textiles", landscape: true, titleEn: "Dusty Rose Dupatta Set", titleBn: "ডাস্টি রোজ ওড়না সেট", subEn: "Soft Pastel Craft", subBn: "কোমল প্যাস্টেল ক্রাফট" },
-  { slug: "detail-maroon-blockprint", cat: "textiles", landscape: true, titleEn: "Maroon Block-Print Close-Up", titleBn: "মেরুন ব্লক-প্রিন্ট ক্লোজ-আপ", subEn: "Artisan Motif Detail", subBn: "সূক্ষ্ম নকশার বিবরণ" },
-  { slug: "detail-rust-blockprint", cat: "textiles", landscape: true, titleEn: "Rust Brown Textile Detail", titleBn: "রাস্ট ব্রাউন কাপড়ের নকশা", subEn: "Hand-Stamped Pattern", subBn: "হাতে ছাপা প্যাটার্ন" },
-  { slug: "set-tangerine-shataranji", cat: "textiles", landscape: true, titleEn: "Tangerine Three-Piece Set", titleBn: "কমলা থ্রি-পিস সেট", subEn: "Vibrant Festive Set", subBn: "উজ্জ্বল উৎসবের সেট" },
-  { slug: "detail-tangerine-batik", cat: "textiles", landscape: true, titleEn: "Tangerine Motif Macro", titleBn: "কমলা বাটিক ম্যাক্রো ডিটেইল", subEn: "Handcrafted Fabric", subBn: "হস্তশিল্প কাপড়" },
-  { slug: "textiles-collection-group", cat: "textiles", landscape: true, titleEn: "Curated Natural Dye Bundle", titleBn: "প্রাকৃতিক রঙের কালেকশন বান্ডেল", subEn: "Indigo, Olive & Earth Tones", subBn: "নীল, অলিভ ও মাটির রঙ" },
-
-  // Shataranji (GI)
-  { slug: "shataranji-ivory-geometric", cat: "shataranji", landscape: true, titleEn: "Ivory Geometric Shataranji", titleBn: "আইভরি জ্যামিতিক শতরঞ্জি", subEn: "Rangpur Shataranji (GI)", subBn: "রংপুর শতরঞ্জি (জিআই)" },
-  { slug: "shataranji-ochre-motif", cat: "shataranji", landscape: true, titleEn: "Ochre Heritage Motif Rug", titleBn: "সোনালি ঐতিহ্যবাহী শতরঞ্জি", subEn: "Rangpur Shataranji (GI)", subBn: "রংপুর শতরঞ্জি (জিআই)" },
-  { slug: "shataranji-emerald-diamond", cat: "shataranji", landscape: true, titleEn: "Emerald Diamond Shataranji", titleBn: "সবুজ ডায়মন্ড শতরঞ্জি", subEn: "Rangpur Shataranji (GI)", subBn: "রংপুর শতরঞ্জি (জিআই)" },
-  { slug: "shataranji-mustard-crimson", cat: "shataranji", landscape: true, titleEn: "Mustard & Crimson Rug", titleBn: "সরিষা ও মেরুন শতরঞ্জি", subEn: "Handwoven Cotton & Yarn", subBn: "হাতে বোনা সুতি ও সুতা" },
-  { slug: "shataranji-prayer-mat", cat: "shataranji", landscape: true, titleEn: "Emerald Handwoven Prayer Mat", titleBn: "সবুজ হাতে বোনা জায়নামাজ", subEn: "Eco Home Textile", subBn: "পরিবেশবান্ধব হোম টেক্সটাইল" },
-  { slug: "shataranji-emerald-doormat", cat: "shataranji", landscape: true, titleEn: "Green & Rust Door Mat", titleBn: "সবুজ ও রাস্ট ডোর ম্যাট", subEn: "Upcycled Craft Texture", subBn: "পুনর্ব্যবহৃত সুতার বুনন" },
-
-  // New additions — Sarees
-  { slug: "saree-olive-garden-portrait", cat: "sarees", landscape: false, titleEn: "Olive Botanical Saree — Garden View", titleBn: "অলিভ বোটানিক্যাল শাড়ি — বাগান ভিউ", subEn: "Handcrafted Cotton", subBn: "হাতে বোনা সুতি" },
-  { slug: "saree-charcoal-balcony-detail", cat: "sarees", landscape: false, titleEn: "Charcoal Saree — Balcony Study", titleBn: "চারকোল শাড়ি — বালকনি স্টাডি", subEn: "Soft Handloom Drape", subBn: "নরম তাঁতের ড্রেপ" },
-  { slug: "saree-indigo-drape-study", cat: "sarees", landscape: false, titleEn: "Royal Indigo Saree — Drape Study", titleBn: "রয়্যাল ইন্ডিগো শাড়ি — ড্রেপ স্টাডি", subEn: "Traditional Block Motif", subBn: "ঐতিহ্যবাহী ব্লক নকশা" },
-  { slug: "saree-terracotta-evening", cat: "sarees", landscape: false, titleEn: "Terracotta Earth Saree — Warm Portrait", titleBn: "টেরাকোটা মাটির শাড়ি — উষ্ণ পোর্ট্রেট", subEn: "Natural Earth Tone", subBn: "প্রাকৃতিক মাটির রঙ" },
-  { slug: "saree-ash-garden-light", cat: "sarees", landscape: false, titleEn: "Ash Grey Saree — Garden Light", titleBn: "ছাই রঙের শাড়ি — বাগানের আলো", subEn: "Subtle Artisan Print", subBn: "সৌম্য কারুপ্রিন্ট" },
-  { slug: "saree-marigold-studio", cat: "sarees", landscape: false, titleEn: "Marigold Festive Saree — Studio Pose", titleBn: "বাসন্তী উৎসবের শাড়ি — স্টুডিও পোজ", subEn: "Radiant Handloom", subBn: "উজ্জ্বল তাঁত" },
-  { slug: "saree-wine-garden-detail", cat: "sarees", landscape: false, titleEn: "Deep Wine Saree — Garden Detail", titleBn: "গাঢ় ওয়াইন শাড়ি — বাগানের বিবরণ", subEn: "Signature Brand Tone", subBn: "ব্র্যান্ডের সিগনেচার রঙ" },
-
-  // New additions — Editorial
-  { slug: "editorial-studio-trio-warm", cat: "editorial", landscape: true, titleEn: "Studio Heritage Editorial — Warm Palette", titleBn: "স্টুডিও এডিটোরিয়াল — উষ্ণ রঙ", subEn: "Charcoal, Terracotta & Indigo", subBn: "চারকোল, টেরাকোটা ও নীল" },
-  { slug: "editorial-garden-light", cat: "editorial", landscape: true, titleEn: "Garden Editorial — Natural Light", titleBn: "বাগান এডিটোরিয়াল — প্রাকৃতিক আলো", subEn: "Handcrafted Sarees", subBn: "হাতে তৈরি শাড়ি" },
-  { slug: "editorial-festive-marigold", cat: "editorial", landscape: false, titleEn: "Festive Heritage Editorial — Marigold", titleBn: "উৎসবের এডিটোরিয়াল — বাসন্তী", subEn: "Marigold, Ash & Wine", subBn: "বাসন্তী, ছাই ও মেরুন" },
-  { slug: "editorial-garden-portrait", cat: "editorial", landscape: false, titleEn: "Garden Editorial — Portrait Study", titleBn: "বাগান এডিটোরিয়াল — পোর্ট্রেট স্টাডি", subEn: "Artisan Lookbook", subBn: "কারিগর লুকবুক" },
-
-  // New additions — Three-Piece & Textiles
-  { slug: "textiles-indigo-handloom-detail", cat: "textiles", landscape: true, titleEn: "Indigo Handloom — Weave Detail", titleBn: "ইন্ডিগো তাঁত — বুননের বিবরণ", subEn: "Breathable Cotton", subBn: "আরামদায়ক সুতি" },
-  { slug: "textiles-indigo-dupatta-fold", cat: "textiles", landscape: true, titleEn: "Indigo Dupatta — Folded Detail", titleBn: "ইন্ডিগো ওড়না — ভাঁজের নকশা", subEn: "Unstitched Cotton", subBn: "আনস্টিচড সুতি" },
-  { slug: "textiles-blush-dupatta-detail", cat: "textiles", landscape: true, titleEn: "Dusty Rose Dupatta — Soft Fold", titleBn: "ডাস্টি রোজ ওড়না — কোমল ভাঁজ", subEn: "Hand-Printed Detail", subBn: "হ্যান্ড-প্রিন্ট নকশা" },
-  { slug: "textiles-rust-blockprint-detail", cat: "textiles", landscape: true, titleEn: "Rust Block-Print — Artisan Motif", titleBn: "রাস্ট ব্লক-প্রিন্ট — কারিগরের নকশা", subEn: "Hand-Stamped Pattern", subBn: "হাতে ছাপা প্যাটার্ন" },
-  { slug: "textiles-tangerine-batik-detail", cat: "textiles", landscape: true, titleEn: "Tangerine Batik — Pattern Close-Up", titleBn: "কমলা বাটিক — নকশার ক্লোজ-আপ", subEn: "Handcrafted Fabric", subBn: "হস্তশিল্প কাপড়" },
-  { slug: "textiles-natural-dye-bundle", cat: "textiles", landscape: true, titleEn: "Natural Dye Textiles — Curated Detail", titleBn: "প্রাকৃতিক রঙের টেক্সটাইল — বাছাইকৃত বিবরণ", subEn: "Indigo, Olive & Earth Tones", subBn: "নীল, অলিভ ও মাটির রঙ" },
-
-  // New additions — Shataranji (GI)
-  { slug: "shataranji-ivory-woven-detail", cat: "shataranji", landscape: true, titleEn: "Ivory Geometric Shataranji — Woven Detail", titleBn: "আইভরি জ্যামিতিক শতরঞ্জি — বুননের বিবরণ", subEn: "Rangpur Shataranji (GI)", subBn: "রংপুর শতরঞ্জি (জিআই)" },
-  { slug: "shataranji-ochre-motif-detail", cat: "shataranji", landscape: true, titleEn: "Ochre Heritage Shataranji — Motif Close-Up", titleBn: "সোনালি ঐতিহ্যবাহী শতরঞ্জি — নকশার ক্লোজ-আপ", subEn: "Rangpur Shataranji (GI)", subBn: "রংপুর শতরঞ্জি (জিআই)" },
-  { slug: "shataranji-mustard-crimson-detail", cat: "shataranji", landscape: true, titleEn: "Mustard & Crimson Shataranji — Yarn Detail", titleBn: "সরিষা ও মেরুন শতরঞ্জি — সুতার বিবরণ", subEn: "Handwoven Cotton & Yarn", subBn: "হাতে বোনা সুতি ও সুতা" },
-  { slug: "shataranji-rust-geometric", cat: "shataranji", landscape: true, titleEn: "Rust & Crimson Shataranji — Handwoven Texture", titleBn: "রাস্ট ও মেরুন শতরঞ্জি — হাতে বোনা টেক্সচার", subEn: "Rangpur Shataranji (GI)", subBn: "রংপুর শতরঞ্জি (জিআই)" },
-  { slug: "shataranji-terracotta-weave", cat: "shataranji", landscape: true, titleEn: "Terracotta & Rust Shataranji — Artisan Weave", titleBn: "টেরাকোটা ও রাস্ট শতরঞ্জি — কারিগরের বুনন", subEn: "Upcycled Yarn Craft", subBn: "পুনর্ব্যবহৃত সুতার বুনন" },
-];
+let GALLERY_ITEMS = [];
 
 const REELS = [
   { slug: "reel-olive-drape", titleEn: "Olive Saree Drape", titleBn: "অলিভ শাড়ির ড্রেপ", subEn: "Texture & Movement", subBn: "বুনন ও সৌন্দর্য" },
@@ -383,8 +309,9 @@ const TRANSLATIONS = {
   }
 };
 
+const GALLERY_DATA_URL = "data/gallery.json";
 const FEATURED_LIMIT = 10;
-const FEATURED_SLUGS = [
+const FEATURED_KEYS = [
   "saree-olive-garden",
   "saree-charcoal-portrait",
   "saree-blush-rickshaw",
@@ -396,19 +323,105 @@ const FEATURED_SLUGS = [
   "shataranji-ivory-geometric",
   "shataranji-emerald-diamond",
 ];
-const FEATURED_ITEMS = FEATURED_SLUGS
-  .map((slug) => GALLERY_ITEMS.find((item) => item.slug === slug))
-  .filter(Boolean);
 
+let FEATURED_ITEMS = [];
 let currentLang = "en";
 let currentFilter = "all";
 let showAllPhotos = false;
-let visibleItems = [...GALLERY_ITEMS];
+let visibleItems = [];
 let lightboxIndex = 0;
 let lightboxMode = "image"; // "image" | "video"
 
 function t(key) {
   return (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang][key]) || TRANSLATIONS.en[key] || key;
+}
+
+function esc(value) {
+  return String(value == null ? "" : value)
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function toBnDigits(value) {
+  return String(value).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[Number(d)]);
+}
+
+function itemTitleEn(item) {
+  return item.titleEn || item.title || "";
+}
+
+function itemSubEn(item) {
+  return item.subEn || item.subtitle || "";
+}
+
+function itemTitle(item) {
+  return currentLang === "bn" ? (item.titleBn || itemTitleEn(item)) : itemTitleEn(item);
+}
+
+function itemSub(item) {
+  return currentLang === "bn" ? (item.subBn || itemSubEn(item)) : itemSubEn(item);
+}
+
+function itemCategory(item) {
+  return item.cat || item.category || "all";
+}
+
+function isLandscape(item) {
+  if (typeof item.landscape === "boolean") return item.landscape;
+  return item.orientation === "landscape";
+}
+
+function isCloudinaryUrl(url) {
+  return /^https:\/\/res\.cloudinary\.com\//i.test(url || "");
+}
+
+// Cloudinary URLs get a lightweight width transform; local paths use the existing thumbs folder.
+function thumbUrl(url) {
+  if (!url) return "";
+  if (isCloudinaryUrl(url)) return url.replace("/upload/", "/upload/w_480,c_limit,f_auto,q_auto/");
+  if (/^https?:\/\//i.test(url)) return url;
+  return url.replace(/^(.*\/)?assets\/img\/(?!thumbs\/)/, "$1assets/img/thumbs/");
+}
+
+function fullUrl(url) {
+  return url || "";
+}
+
+function computeFeaturedItems() {
+  FEATURED_ITEMS = FEATURED_KEYS
+    .map((key) => GALLERY_ITEMS.find((item) => String(item.image || "").includes(key)))
+    .filter(Boolean);
+  for (const item of GALLERY_ITEMS) {
+    if (FEATURED_ITEMS.length >= FEATURED_LIMIT) break;
+    if (!FEATURED_ITEMS.includes(item)) FEATURED_ITEMS.push(item);
+  }
+}
+
+function updateGalleryCounts() {
+  const n = GALLERY_ITEMS.length;
+  const sub = document.querySelector('[data-i18n="galSub"]');
+  if (sub) {
+    sub.textContent = currentLang === "bn"
+      ? `আমাদের শাড়ি, থ্রি-পিস ও রংপুর শতরঞ্জি কালেকশনের বাছাইকৃত ${toBnDigits(n)}টি ছবি। বড় করে দেখতে বা সরাসরি জিজ্ঞাসা করতে ছবিতে ক্লিক করুন।`
+      : `Explore ${n} curated photographs from our authentic saree, textile, and Rangpur Shataranji collections. Click any photo to zoom or inquire directly.`;
+  }
+}
+
+async function loadGallery() {
+  try {
+    const res = await fetch(GALLERY_DATA_URL, { cache: "no-cache" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    GALLERY_ITEMS = Array.isArray(data) ? data : (Array.isArray(data.gallery) ? data.gallery : []);
+  } catch (err) {
+    console.error("Could not load gallery data:", err);
+    GALLERY_ITEMS = [];
+  }
+  computeFeaturedItems();
+  updateGalleryCounts();
+  renderGallery();
 }
 
 function waUrl(message) {
@@ -424,7 +437,7 @@ function applyLanguage() {
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
-    if (TRANSLATIONS[currentLang][key] !== undefined) el.textContent = TRANSLATIONS[currentLang][key];
+    if (key !== "galSub" && TRANSLATIONS[currentLang][key] !== undefined) el.textContent = TRANSLATIONS[currentLang][key];
   });
 
   document.querySelectorAll("[data-i18n-html]").forEach((el) => {
@@ -437,6 +450,7 @@ function applyLanguage() {
   });
 
   renderReels();
+  updateGalleryCounts();
   renderGallery();
 }
 
@@ -484,21 +498,24 @@ function renderGallery() {
   if (!grid) return;
   const filtered = currentFilter === "all"
     ? [...GALLERY_ITEMS]
-    : GALLERY_ITEMS.filter((item) => item.cat === currentFilter);
+    : GALLERY_ITEMS.filter((item) => itemCategory(item) === currentFilter);
 
   // Keep the default "All Photos" view light; category filters show all their photos.
   const isTruncated = currentFilter === "all" && !showAllPhotos && filtered.length > FEATURED_LIMIT;
   visibleItems = isTruncated ? FEATURED_ITEMS : filtered;
 
-  grid.innerHTML = visibleItems.map((item, idx) => `
-    <button class="gallery-item ${item.landscape ? "landscape" : ""}" type="button" data-idx="${idx}" aria-label="${currentLang === "bn" ? item.titleBn : item.titleEn}">
-      <img src="assets/img/thumbs/${item.slug}.webp" alt="${currentLang === "bn" ? item.titleBn : item.titleEn}" loading="lazy" />
+  grid.innerHTML = visibleItems.map((item, idx) => {
+    const title = esc(itemTitle(item));
+    const sub = esc(itemSub(item));
+    return `
+    <button class="gallery-item ${isLandscape(item) ? "landscape" : ""}" type="button" data-idx="${idx}" aria-label="${title}">
+      <img src="${esc(thumbUrl(item.image))}" alt="${title}" loading="lazy" />
       <div class="gallery-cap">
-        <strong>${currentLang === "bn" ? item.titleBn : item.titleEn}</strong>
-        <span>${currentLang === "bn" ? item.subBn : item.subEn}</span>
+        <strong>${title}</strong>
+        <span>${sub}</span>
       </div>
-    </button>
-  `).join("");
+    </button>`;
+  }).join("");
 
   grid.querySelectorAll(".gallery-item").forEach((btn) => {
     btn.addEventListener("click", () => openImageLightbox(Number(btn.dataset.idx)));
@@ -512,7 +529,7 @@ function renderGallery() {
     toggle.setAttribute("aria-expanded", String(showAllPhotos));
     const key = showAllPhotos ? "showFeatured" : "showAll";
     toggle.textContent = t(key).replace("{n}", currentLang === "bn"
-      ? String(filtered.length).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[Number(d)])
+      ? toBnDigits(filtered.length)
       : String(filtered.length));
   }
 }
@@ -548,10 +565,10 @@ function openImageLightbox(idx) {
 function updateImageLightbox() {
   const item = visibleItems[lightboxIndex];
   if (!item) return;
-  const title = currentLang === "bn" ? item.titleBn : item.titleEn;
-  const sub = currentLang === "bn" ? item.subBn : item.subEn;
+  const title = itemTitle(item);
+  const sub = itemSub(item);
   const img = document.getElementById("lbImg");
-  img.src = `assets/img/${item.slug}.webp`;
+  img.src = fullUrl(item.image);
   img.alt = title;
   document.getElementById("lbTitle").textContent = title;
   document.getElementById("lbSub").textContent = `${sub}  •  ${lightboxIndex + 1} / ${visibleItems.length}`;
@@ -678,4 +695,5 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   applyLanguage();
+  loadGallery();
 });

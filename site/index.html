@@ -16,6 +16,20 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://aporajita-bd-craft.netlify.app/" />
 
+  <!-- Netlify Identity: redirect invite/login links cleanly to /admin/ -->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", (user) => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
+  </script>
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
