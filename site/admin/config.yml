@@ -13,18 +13,20 @@ media_library:
 collections:
   - name: "gallery"
     label: "Photo Gallery"
-    label_singular: "Gallery Photo"
-    file: "site/data/gallery.json"
-    fields:
+    files:
       - name: "gallery"
-        label: "Gallery Photos"
-        widget: "list"
-        summary: "{{image}} — {{title}} ({{category}})"
+        label: "Gallery Items"
+        file: "site/data/gallery.json"
         fields:
-          - { label: "Image", name: "image", widget: "image", required: true }
-          - { label: "Title", name: "title", widget: "string", required: true }
-          - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
-          - { label: "Title (Bangla, optional)", name: "titleBn", widget: "string", required: false }
-          - { label: "Subtitle (Bangla, optional)", name: "subtitleBn", widget: "string", required: false }
-          - { label: "Category", name: "category", widget: "select", options: ["sarees", "editorial", "textiles", "shataranji"], required: true }
-          - { label: "Orientation", name: "orientation", widget: "select", options: ["portrait", "landscape"], default: "portrait", required: true }
+          - name: "gallery"
+            label: "Gallery Photos"
+            widget: "list"
+            summary: "{{image}} — {{title}} ({{category}})"
+            fields:
+              - { label: "Image", name: "image", widget: "image", required: true }
+              - { label: "Title", name: "title", widget: "string", required: true }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
+              - { label: "Title (Bangla, optional)", name: "titleBn", widget: "string", required: false }
+              - { label: "Subtitle (Bangla, optional)", name: "subtitleBn", widget: "string", required: false }
+              - { label: "Category", name: "category", widget: "select", options: ["sarees", "editorial", "textiles", "shataranji"], required: true }
+              - { label: "Orientation", name: "orientation", widget: "select", options: ["portrait", "landscape"], default: "portrait", required: true }
