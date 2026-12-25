@@ -1,7 +1,7 @@
 {
   "gallery": [
     {
-      "image": "assets/img/editorial-trio-festive.webp",
+      "image": "/assets/img/editorial-trio-festive.webp",
       "title": "Festive Heritage Trio",
       "subtitle": "Marigold, Ash Grey & Deep Wine",
       "titleBn": "উৎসবের ঐতিহ্যবাহী শাড়ি কালেকশন",
@@ -10,7 +10,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/editorial-trio-garden.webp",
+      "image": "/assets/img/editorial-trio-garden.webp",
       "title": "Garden Editorial Trio",
       "subtitle": "Handcrafted Sarees",
       "titleBn": "প্রকৃতির সান্নিধ্যে শাড়ি সিরিজ",
@@ -19,7 +19,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/editorial-duo-marigold-wine.webp",
+      "image": "/assets/img/editorial-duo-marigold-wine.webp",
       "title": "Marigold & Wine Duo",
       "subtitle": "Handloom Sarees",
       "titleBn": "বাসন্তী ও ওয়াইন মেরুন জুটি",
@@ -28,7 +28,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/editorial-trio-studio.webp",
+      "image": "/assets/img/editorial-trio-studio.webp",
       "title": "Studio Heritage Trio",
       "subtitle": "Charcoal, Terracotta & Indigo",
       "titleBn": "স্টুডিও এডিটোরিয়াল কালেকশন",
@@ -37,7 +37,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-olive-garden.webp",
+      "image": "/assets/img/saree-olive-garden.webp",
       "title": "Olive Botanical Print Saree",
       "subtitle": "Handcrafted Saree",
       "titleBn": "অলিভ বোটানিক্যাল প্রিন্ট শাড়ি",
@@ -46,7 +46,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-olive-seated.webp",
+      "image": "/assets/img/saree-olive-seated.webp",
       "title": "Olive Green Saree Look",
       "subtitle": "Classic Drape",
       "titleBn": "অলিভ সবুজ শাড়ি লুক",
@@ -55,7 +55,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-charcoal-portrait.webp",
+      "image": "/assets/img/saree-charcoal-portrait.webp",
       "title": "Charcoal Motif Saree",
       "subtitle": "Evening Heritage",
       "titleBn": "চারকোল নকশা শাড়ি",
@@ -64,7 +64,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-charcoal-balcony.webp",
+      "image": "/assets/img/saree-charcoal-balcony.webp",
       "title": "Charcoal Saree Full Drape",
       "subtitle": "Soft Handloom",
       "titleBn": "চারকোল শাড়ি ফুল লুক",
@@ -73,7 +73,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-slate-namaste.webp",
+      "image": "/assets/img/saree-slate-namaste.webp",
       "title": "Slate Geometric Saree",
       "subtitle": "Warm Artisan Spirit",
       "titleBn": "স্লেট জ্যামিতিক শাড়ি",
@@ -82,7 +82,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-blush-balcony.webp",
+      "image": "/assets/img/saree-blush-balcony.webp",
       "title": "Blush Rose Print Saree",
       "subtitle": "Everyday Elegance",
       "titleBn": "ব্লাশ গোলাপি প্রিন্ট শাড়ি",
@@ -91,7 +91,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-blush-rickshaw.webp",
+      "image": "/assets/img/saree-blush-rickshaw.webp",
       "title": "Blush Rose — Rickshaw Art",
       "subtitle": "Bangladesh Heritage",
       "titleBn": "ব্লাশ গোলাপি ও রিকশা আর্ট",
@@ -100,7 +100,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-indigo-drape.webp",
+      "image": "/assets/img/saree-indigo-drape.webp",
       "title": "Royal Indigo Saree Drape",
       "subtitle": "Traditional Block Motif",
       "titleBn": "রয়্যাল ইন্ডিগো শাড়ি",
@@ -109,7 +109,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-indigo-portrait.webp",
+      "image": "/assets/img/saree-indigo-portrait.webp",
       "title": "Royal Indigo Portrait",
       "subtitle": "Handcrafted Cotton",
       "titleBn": "রয়্যাল ইন্ডিগো পোর্ট্রেট",
@@ -118,7 +118,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-terracotta-balcony.webp",
+      "image": "/assets/img/saree-terracotta-balcony.webp",
       "title": "Terracotta Earth Saree",
       "subtitle": "Natural Earth Tone",
       "titleBn": "টেরাকোটা মাটির রঙের শাড়ি",
@@ -127,7 +127,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-terracotta-rickshaw.webp",
+      "image": "/assets/img/saree-terracotta-rickshaw.webp",
       "title": "Terracotta — Rickshaw Art",
       "subtitle": "Heritage Story",
       "titleBn": "টেরাকোটা ও রিকশা আর্ট",
@@ -136,7 +136,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-charcoal-steps.webp",
+      "image": "/assets/img/saree-charcoal-steps.webp",
       "title": "Charcoal Editorial Drape",
       "subtitle": "Modern Silhouette",
       "titleBn": "চারকোল এডিটোরিয়াল লুক",
@@ -145,7 +145,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-ash-garden.webp",
+      "image": "/assets/img/saree-ash-garden.webp",
       "title": "Ash Grey Classic Saree",
       "subtitle": "Subtle Artisan Print",
       "titleBn": "ছাই রঙের ক্লাসিক শাড়ি",
@@ -154,7 +154,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-marigold-portrait.webp",
+      "image": "/assets/img/saree-marigold-portrait.webp",
       "title": "Marigold Festive Saree",
       "subtitle": "Radiant Handloom",
       "titleBn": "বাসন্তী হলুদ উৎসবের শাড়ি",
@@ -163,7 +163,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-wine-garden.webp",
+      "image": "/assets/img/saree-wine-garden.webp",
       "title": "Deep Wine Maroon Saree",
       "subtitle": "Signature Brand Tone",
       "titleBn": "গাঢ় ওয়াইন মেরুন শাড়ি",
@@ -172,7 +172,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-wine-drape.webp",
+      "image": "/assets/img/saree-wine-drape.webp",
       "title": "Wine Saree Flowing Drape",
       "subtitle": "Handwoven Grace",
       "titleBn": "ওয়াইন মেরুন শাড়ির ড্রেপ",
@@ -181,7 +181,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/set-indigo-flatlay.webp",
+      "image": "/assets/img/set-indigo-flatlay.webp",
       "title": "Royal Indigo Three-Piece Set",
       "subtitle": "Styled on Handwoven Shataranji",
       "titleBn": "রয়্যাল ইন্ডিগো থ্রি-পিস সেট",
@@ -190,7 +190,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/set-indigo-dupatta.webp",
+      "image": "/assets/img/set-indigo-dupatta.webp",
       "title": "Indigo Dupatta & Dress Set",
       "subtitle": "Unstitched Cotton",
       "titleBn": "ইন্ডিগো ওড়না ও থ্রি-পিস",
@@ -199,7 +199,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/set-purple-shataranji.webp",
+      "image": "/assets/img/set-purple-shataranji.webp",
       "title": "Deep Purple Three-Piece Set",
       "subtitle": "Hand-Printed Detail",
       "titleBn": "বেগুনি থ্রি-পিস সেট",
@@ -208,7 +208,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/set-charcoal-dupatta.webp",
+      "image": "/assets/img/set-charcoal-dupatta.webp",
       "title": "Charcoal Handloom Dupatta",
       "subtitle": "Breathable Weave",
       "titleBn": "চারকোল তাঁতের ওড়না",
@@ -217,7 +217,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/set-blush-dupatta.webp",
+      "image": "/assets/img/set-blush-dupatta.webp",
       "title": "Dusty Rose Dupatta Set",
       "subtitle": "Soft Pastel Craft",
       "titleBn": "ডাস্টি রোজ ওড়না সেট",
@@ -226,7 +226,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/detail-maroon-blockprint.webp",
+      "image": "/assets/img/detail-maroon-blockprint.webp",
       "title": "Maroon Block-Print Close-Up",
       "subtitle": "Artisan Motif Detail",
       "titleBn": "মেরুন ব্লক-প্রিন্ট ক্লোজ-আপ",
@@ -235,7 +235,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/detail-rust-blockprint.webp",
+      "image": "/assets/img/detail-rust-blockprint.webp",
       "title": "Rust Brown Textile Detail",
       "subtitle": "Hand-Stamped Pattern",
       "titleBn": "রাস্ট ব্রাউন কাপড়ের নকশা",
@@ -244,7 +244,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/set-tangerine-shataranji.webp",
+      "image": "/assets/img/set-tangerine-shataranji.webp",
       "title": "Tangerine Three-Piece Set",
       "subtitle": "Vibrant Festive Set",
       "titleBn": "কমলা থ্রি-পিস সেট",
@@ -253,7 +253,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/detail-tangerine-batik.webp",
+      "image": "/assets/img/detail-tangerine-batik.webp",
       "title": "Tangerine Motif Macro",
       "subtitle": "Handcrafted Fabric",
       "titleBn": "কমলা বাটিক ম্যাক্রো ডিটেইল",
@@ -262,7 +262,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/textiles-collection-group.webp",
+      "image": "/assets/img/textiles-collection-group.webp",
       "title": "Curated Natural Dye Bundle",
       "subtitle": "Indigo, Olive & Earth Tones",
       "titleBn": "প্রাকৃতিক রঙের কালেকশন বান্ডেল",
@@ -271,7 +271,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-ivory-geometric.webp",
+      "image": "/assets/img/shataranji-ivory-geometric.webp",
       "title": "Ivory Geometric Shataranji",
       "subtitle": "Rangpur Shataranji (GI)",
       "titleBn": "আইভরি জ্যামিতিক শতরঞ্জি",
@@ -280,7 +280,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-ochre-motif.webp",
+      "image": "/assets/img/shataranji-ochre-motif.webp",
       "title": "Ochre Heritage Motif Rug",
       "subtitle": "Rangpur Shataranji (GI)",
       "titleBn": "সোনালি ঐতিহ্যবাহী শতরঞ্জি",
@@ -289,7 +289,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-emerald-diamond.webp",
+      "image": "/assets/img/shataranji-emerald-diamond.webp",
       "title": "Emerald Diamond Shataranji",
       "subtitle": "Rangpur Shataranji (GI)",
       "titleBn": "সবুজ ডায়মন্ড শতরঞ্জি",
@@ -298,7 +298,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-mustard-crimson.webp",
+      "image": "/assets/img/shataranji-mustard-crimson.webp",
       "title": "Mustard & Crimson Rug",
       "subtitle": "Handwoven Cotton & Yarn",
       "titleBn": "সরিষা ও মেরুন শতরঞ্জি",
@@ -307,7 +307,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-prayer-mat.webp",
+      "image": "/assets/img/shataranji-prayer-mat.webp",
       "title": "Emerald Handwoven Prayer Mat",
       "subtitle": "Eco Home Textile",
       "titleBn": "সবুজ হাতে বোনা জায়নামাজ",
@@ -316,7 +316,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-emerald-doormat.webp",
+      "image": "/assets/img/shataranji-emerald-doormat.webp",
       "title": "Green & Rust Door Mat",
       "subtitle": "Upcycled Craft Texture",
       "titleBn": "সবুজ ও রাস্ট ডোর ম্যাট",
@@ -325,7 +325,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/saree-olive-garden-portrait.webp",
+      "image": "/assets/img/saree-olive-garden-portrait.webp",
       "title": "Olive Botanical Saree — Garden View",
       "subtitle": "Handcrafted Cotton",
       "titleBn": "অলিভ বোটানিক্যাল শাড়ি — বাগান ভিউ",
@@ -334,7 +334,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-charcoal-balcony-detail.webp",
+      "image": "/assets/img/saree-charcoal-balcony-detail.webp",
       "title": "Charcoal Saree — Balcony Study",
       "subtitle": "Soft Handloom Drape",
       "titleBn": "চারকোল শাড়ি — বালকনি স্টাডি",
@@ -343,7 +343,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-indigo-drape-study.webp",
+      "image": "/assets/img/saree-indigo-drape-study.webp",
       "title": "Royal Indigo Saree — Drape Study",
       "subtitle": "Traditional Block Motif",
       "titleBn": "রয়্যাল ইন্ডিগো শাড়ি — ড্রেপ স্টাডি",
@@ -352,7 +352,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-terracotta-evening.webp",
+      "image": "/assets/img/saree-terracotta-evening.webp",
       "title": "Terracotta Earth Saree — Warm Portrait",
       "subtitle": "Natural Earth Tone",
       "titleBn": "টেরাকোটা মাটির শাড়ি — উষ্ণ পোর্ট্রেট",
@@ -361,7 +361,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-ash-garden-light.webp",
+      "image": "/assets/img/saree-ash-garden-light.webp",
       "title": "Ash Grey Saree — Garden Light",
       "subtitle": "Subtle Artisan Print",
       "titleBn": "ছাই রঙের শাড়ি — বাগানের আলো",
@@ -370,7 +370,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-marigold-studio.webp",
+      "image": "/assets/img/saree-marigold-studio.webp",
       "title": "Marigold Festive Saree — Studio Pose",
       "subtitle": "Radiant Handloom",
       "titleBn": "বাসন্তী উৎসবের শাড়ি — স্টুডিও পোজ",
@@ -379,7 +379,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/saree-wine-garden-detail.webp",
+      "image": "/assets/img/saree-wine-garden-detail.webp",
       "title": "Deep Wine Saree — Garden Detail",
       "subtitle": "Signature Brand Tone",
       "titleBn": "গাঢ় ওয়াইন শাড়ি — বাগানের বিবরণ",
@@ -388,7 +388,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/editorial-studio-trio-warm.webp",
+      "image": "/assets/img/editorial-studio-trio-warm.webp",
       "title": "Studio Heritage Editorial — Warm Palette",
       "subtitle": "Charcoal, Terracotta & Indigo",
       "titleBn": "স্টুডিও এডিটোরিয়াল — উষ্ণ রঙ",
@@ -397,7 +397,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/editorial-garden-light.webp",
+      "image": "/assets/img/editorial-garden-light.webp",
       "title": "Garden Editorial — Natural Light",
       "subtitle": "Handcrafted Sarees",
       "titleBn": "বাগান এডিটোরিয়াল — প্রাকৃতিক আলো",
@@ -406,7 +406,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/editorial-festive-marigold.webp",
+      "image": "/assets/img/editorial-festive-marigold.webp",
       "title": "Festive Heritage Editorial — Marigold",
       "subtitle": "Marigold, Ash & Wine",
       "titleBn": "উৎসবের এডিটোরিয়াল — বাসন্তী",
@@ -415,7 +415,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/editorial-garden-portrait.webp",
+      "image": "/assets/img/editorial-garden-portrait.webp",
       "title": "Garden Editorial — Portrait Study",
       "subtitle": "Artisan Lookbook",
       "titleBn": "বাগান এডিটোরিয়াল — পোর্ট্রেট স্টাডি",
@@ -424,7 +424,7 @@
       "orientation": "portrait"
     },
     {
-      "image": "assets/img/textiles-indigo-handloom-detail.webp",
+      "image": "/assets/img/textiles-indigo-handloom-detail.webp",
       "title": "Indigo Handloom — Weave Detail",
       "subtitle": "Breathable Cotton",
       "titleBn": "ইন্ডিগো তাঁত — বুননের বিবরণ",
@@ -433,7 +433,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/textiles-indigo-dupatta-fold.webp",
+      "image": "/assets/img/textiles-indigo-dupatta-fold.webp",
       "title": "Indigo Dupatta — Folded Detail",
       "subtitle": "Unstitched Cotton",
       "titleBn": "ইন্ডিগো ওড়না — ভাঁজের নকশা",
@@ -442,7 +442,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/textiles-blush-dupatta-detail.webp",
+      "image": "/assets/img/textiles-blush-dupatta-detail.webp",
       "title": "Dusty Rose Dupatta — Soft Fold",
       "subtitle": "Hand-Printed Detail",
       "titleBn": "ডাস্টি রোজ ওড়না — কোমল ভাঁজ",
@@ -451,7 +451,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/textiles-rust-blockprint-detail.webp",
+      "image": "/assets/img/textiles-rust-blockprint-detail.webp",
       "title": "Rust Block-Print — Artisan Motif",
       "subtitle": "Hand-Stamped Pattern",
       "titleBn": "রাস্ট ব্লক-প্রিন্ট — কারিগরের নকশা",
@@ -460,7 +460,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/textiles-tangerine-batik-detail.webp",
+      "image": "/assets/img/textiles-tangerine-batik-detail.webp",
       "title": "Tangerine Batik — Pattern Close-Up",
       "subtitle": "Handcrafted Fabric",
       "titleBn": "কমলা বাটিক — নকশার ক্লোজ-আপ",
@@ -469,7 +469,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/textiles-natural-dye-bundle.webp",
+      "image": "/assets/img/textiles-natural-dye-bundle.webp",
       "title": "Natural Dye Textiles — Curated Detail",
       "subtitle": "Indigo, Olive & Earth Tones",
       "titleBn": "প্রাকৃতিক রঙের টেক্সটাইল — বাছাইকৃত বিবরণ",
@@ -478,7 +478,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-ivory-woven-detail.webp",
+      "image": "/assets/img/shataranji-ivory-woven-detail.webp",
       "title": "Ivory Geometric Shataranji — Woven Detail",
       "subtitle": "Rangpur Shataranji (GI)",
       "titleBn": "আইভরি জ্যামিতিক শতরঞ্জি — বুননের বিবরণ",
@@ -487,7 +487,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-ochre-motif-detail.webp",
+      "image": "/assets/img/shataranji-ochre-motif-detail.webp",
       "title": "Ochre Heritage Shataranji — Motif Close-Up",
       "subtitle": "Rangpur Shataranji (GI)",
       "titleBn": "সোনালি ঐতিহ্যবাহী শতরঞ্জি — নকশার ক্লোজ-আপ",
@@ -496,7 +496,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-mustard-crimson-detail.webp",
+      "image": "/assets/img/shataranji-mustard-crimson-detail.webp",
       "title": "Mustard & Crimson Shataranji — Yarn Detail",
       "subtitle": "Handwoven Cotton & Yarn",
       "titleBn": "সরিষা ও মেরুন শতরঞ্জি — সুতার বিবরণ",
@@ -505,7 +505,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-rust-geometric.webp",
+      "image": "/assets/img/shataranji-rust-geometric.webp",
       "title": "Rust & Crimson Shataranji — Handwoven Texture",
       "subtitle": "Rangpur Shataranji (GI)",
       "titleBn": "রাস্ট ও মেরুন শতরঞ্জি — হাতে বোনা টেক্সচার",
@@ -514,7 +514,7 @@
       "orientation": "landscape"
     },
     {
-      "image": "assets/img/shataranji-terracotta-weave.webp",
+      "image": "/assets/img/shataranji-terracotta-weave.webp",
       "title": "Terracotta & Rust Shataranji — Artisan Weave",
       "subtitle": "Upcycled Yarn Craft",
       "titleBn": "টেরাকোটা ও রাস্ট শতরঞ্জি — কারিগরের বুনন",
